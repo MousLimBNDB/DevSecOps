@@ -1,0 +1,21 @@
+# Ignore virtual environments
+.venv/
+venv/
+env/
+
+# Ignore python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local database (we will mount this via a Docker Volume instead!)
+database/
+
+# Ignore IDE configs
+.vscode/
+.idea/
+
+# Ignore git
+.git/
+.gitignore
